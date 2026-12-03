@@ -1,0 +1,15 @@
+{
+  "id": "catppuccin-companion",
+  "name": "Catppuccin Companion",
+  "type": "widget",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "minAppVersion": "2.6.0",
+  "author": { "name": "NONDEADER", "github": "NONDEADER" },
+  "description": "A Mocha pixel cat that dances while music plays, rests when paused, and keeps time with a terminal progress bar.",
+  "tags": ["catppuccin", "mocha", "cat", "terminal", "now-playing", "pixel-art"],
+  "previews": ["previews/companion.png"],
+  "swatch": ["#1e1e2e", "#181825", "#cba6f7"],
+  "updatedAt": "2026-12-03",
+  "entry": "widget.js"
+}

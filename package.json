@@ -1,0 +1,10 @@
+{
+  "name": "lastwave-catppuccin-companion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check widget.js && node scripts/check.mjs",
+    "preview": "node scripts/preview.mjs"
+  }
+}
